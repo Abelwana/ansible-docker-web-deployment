@@ -1,0 +1,4 @@
+hosts
+*.retry
+backups/
+ios_configurations/
